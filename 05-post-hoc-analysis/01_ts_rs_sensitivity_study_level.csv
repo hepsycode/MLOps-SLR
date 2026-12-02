@@ -1,0 +1,23 @@
+study_id,publication_year,title,paper_doi_url,TS_domain_adapted,TS_strict_proposed,TS_changed,RS_domain_adapted,RS_strict_proposed,RS_changed
+P001,2026,HGQ High Granularity Quantization for Real-time Neural Networks on FPGAs,https://doi.org/10.1145/3748173.3779200,Explicit,Explicit,false,Explicit,Explicit,false
+SB01,2026,MetaML-Pro - Cross-Stage Design Flow Automation for Efficient Deep Learning Acceleration,https://doi.org/10.1145/3795794,Explicit,Explicit,false,Explicit,Explicit,false
+P029,2025,"TernaryGNNs A High-Throughput, Area-Efficient Ternary Weight GNNs Inference Framework on CPU-FPGA Heterogeneous Platform",https://doi.org/10.1145/3776568,Explicit,Explicit,false,Explicit,Explicit,false
+P015,2025,The State of Simulation Frameworks for Evaluating Emerging LLM Accelerators,https://doi.org/10.1145/3716368.3735292,Absent,Absent,false,Absent,Absent,false
+P017,2025,Multi-level Machine Learning-Guided Autotuning for Efficient Code Generation on a Deep Learning Accelerator,https://doi.org/10.1145/3735452.3735538,Explicit,Explicit,false,Explicit,Explicit,false
+P032,2025,Automatically Improving LLM-based Verilog Generation using EDA Tool Feedback,https://doi.org/10.1145/3723876,Absent,Absent,false,Explicit,Partial,true
+SB32,2025,Leveraging Incremental Machine Learning forReconfigurable Systems Modeling under Dynamic Workloads,https://doi.org/10.1145/3715154,Explicit,Explicit,false,Explicit,Explicit,false
+P034,2024,OpenLLM-RTL Open Dataset and Benchmark for LLM-Aided Design RTL Generation,https://doi.org/10.1145/3676536.3697118,Partial,Partial,false,Absent,Absent,false
+P046,2024,ChatCPU An Agile CPU Design & Verification Platform with LLM,https://doi.org/10.1145/3649329.3658493,Explicit,Explicit,false,Explicit,Absent,true
+P049,2024,Data is all you need Finetuning LLMs for chip design via an automated design-data augmentation framework,https://doi.org/10.1145/3649329.3657356,Explicit,Explicit,false,Absent,Absent,false
+P055,2024,Invited Paper SoftwareHardware Co-design for LLM and Its Application for Design Verification,https://doi.org/10.1109/ASP-DAC58780.2024.10473893,Partial,Partial,false,Absent,Absent,false
+P064,2023,Optimization of AI SoC with Compiler-assisted Virtual Design Platform,https://doi.org/10.1145/3569052.3578930,Explicit,Absent,true,Explicit,Absent,true
+P065,2023,Agile Hardware and Software Co-design for RISC-V-based Multi-precision Deep Learning Microprocessor,https://doi.org/10.1145/3566097.3567871,Explicit,Explicit,false,Explicit,Explicit,false
+P068,2023,Explainable-DSE An Agile and Explainable Exploration of Efficient HWSW Codesigns of Deep Learning Accelerators Using Bottleneck Analysis,https://doi.org/10.1145/3623278.3624772,Explicit,Absent,true,Partial,Partial,false
+P088,2022,Graph Neural Network based Hardware Trojan Detection at Intermediate Representative for SoC Platforms,https://doi.org/10.1145/3526241.3530827,Explicit,Explicit,false,Absent,Absent,false
+P093,2022,"High-Level Synthesis Performance Prediction using GNNs Benchmarking, Modeling, and Advancing",https://doi.org/10.1145/3489517.3530408,Explicit,Explicit,false,Partial,Partial,false
+P095,2022,Machine Learning Based Framework for Fast Resource Estimation of RTL Designs Targeting FPGAs,https://doi.org/10.1145/3555047,Explicit,Explicit,false,Partial,Partial,false
+P145,2022,Applying GNNs to Timing Estimation at RTL,https://doi.org/10.1145/3508352.3561095,Explicit,Explicit,false,Absent,Absent,false
+P110,2021,Statement-Level Timing Estimation for Embedded System Design Using Machine Learning Techniques,https://doi.org/10.1145/3427921.3450258,Explicit,Explicit,false,Absent,Absent,false
+P124,2020,Cost Estimation for Configurable Model-Driven SoC Designs Using Machine Learning,https://doi.org/10.1145/3386263.3406950,Explicit,Explicit,false,Absent,Absent,false
+SB13,2020,AutoDNNchip - An automated dnn chip predictor and builder for both FPGAs and ASICs,https://doi.org/10.1145/3373087.3375306,Explicit,Explicit,false,Explicit,Absent,true
+SB14,2020,Best of Both Worlds: AutoML Codesign of a CNN and its Hardware Accelerator,https://doi.org/10.1109/DAC18072.2020.9218596,Explicit,Explicit,false,Partial,Partial,false
